@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>少萝吃78 - 品牌官方站 · 内容解析与观看指南 | 少萝吃78在线</title>
+<meta name="description" content="少萝吃78在线观看免费在线看平台官方介绍，少萝吃78品牌聚焦轻量短视频内容的整理与解析，提供观看指南、主题专题与使用帮助。">
+<meta name="keywords" content="少萝吃78,少萝吃78在线观看,少萝吃78免费在线看">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.shaoluochi78.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="少萝吃78 - 内容解析与观看指南">
+<meta property="og:description" content="少萝吃78在线观看免费在线看品牌官方站，内容解析、专题整理与使用帮助。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#2f6fd6;
+  --brand-deep:#1c4fa6;
+  --brand-soft:#e8f0fd;
+  --accent:#f2994a;
+  --accent-soft:#fdf1e3;
+  --ink:#1a2233;
+  --ink-2:#3c485f;
+  --ink-3:#6b7688;
+  --line:#dfe5ef;
+  --paper:#f6f8fc;
+  --card:#ffffff;
+  --ok:#2f9e6b;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(28,50,90,.08);
+  --shadow-lg:0 14px 40px rgba(28,50,90,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+a:focus-visible,button:focus-visible{outline:3px solid rgba(47,111,214,.5);outline-offset:2px;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink);letter-spacing:.2px;}
+p{margin:0 0 1em;}
+ul{padding-left:1.2em;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:200;border-radius:0 0 8px 0;}
+.skip:focus{left:0;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.5px;}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#5b9bf0 70%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(47,111,214,.32);
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-3);letter-spacing:1.5px;}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.25rem;}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:500;
+  transition:background .18s,color .18s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+.nav-cta{
+  background:var(--brand);color:#fff!important;font-weight:600;padding:.5rem 1rem!important;
+  box-shadow:0 4px 12px rgba(47,111,214,.28);
+}
+.nav-cta:hover{background:var(--brand-deep)!important;}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  background:var(--card);border-radius:11px;cursor:pointer;position:relative;
+}
+.burger span{position:absolute;left:12px;right:12px;height:2px;background:var(--ink);border-radius:2px;transition:.24s;}
+.burger span:nth-child(1){top:15px;}
+.burger span:nth-child(2){top:21px;}
+.burger span:nth-child(3){top:27px;}
+.burger[aria-expanded="true"] span:nth-child(1){top:21px;transform:rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){top:21px;transform:rotate(-45deg);}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(242,153,74,.22),transparent 62%),
+    radial-gradient(760px 400px at 4% 0%,rgba(47,111,214,.18),transparent 60%),
+    linear-gradient(180deg,#ffffff,#eef3fc);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center;padding:3.4rem 0 3rem;}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:var(--card);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:.8rem;font-weight:600;padding:.32rem .8rem;border-radius:999px;
+  box-shadow:var(--shadow);margin-bottom:1rem;
+}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--ok);display:inline-block;}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);font-weight:800;letter-spacing:-.5px;margin-bottom:.7rem;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.13rem);color:var(--ink-2);max-width:38ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid transparent;border-radius:11px;
+  padding:.72rem 1.25rem;font-size:.95rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:transform .16s,box-shadow .16s,background .16s,color .16s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,214,.3);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);transform:translateY(-2px);text-decoration:none;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2;}
+.hero-stats div span{font-size:.82rem;color:var(--ink-3);}
+.hero-art{position:relative;}
+.hero-art img{
+  border-radius:20px;box-shadow:var(--shadow-lg);width:100%;object-fit:cover;
+  aspect-ratio:4/3;border:6px solid #fff;
+}
+.hero-chip{
+  position:absolute;background:var(--card);border-radius:12px;box-shadow:var(--shadow-lg);
+  padding:.6rem .85rem;font-size:.82rem;font-weight:600;color:var(--ink-2);display:flex;align-items:center;gap:.45rem;
+}
+.hero-chip.one{left:-10px;top:18px;}
+.hero-chip.two{right:-6px;bottom:22px;color:var(--brand-deep);}
+.hero-chip b{color:var(--accent);font-size:1rem;}
+
+/* ---------- generic section ---------- */
+.section{padding:3.4rem 0;}
+.section.alt{background:#fff;border-block:1px solid var(--line);}
+.sec-head{max-width:64ch;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--brand);
+  background:var(--brand-soft);padding:.25rem .7rem;border-radius:6px;margin-bottom:.75rem;text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin-bottom:.5rem;}
+.sec-head p{color:var(--ink-3);margin:0;}
+
+/* ---------- cards ---------- */
+.grid{display:grid;gap:1.25rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c8d8f2;}
+.card h3{font-size:1.08rem;display:flex;align-items:center;gap:.5rem;}
+.card h3 .dot{width:9px;height:9px;border-radius:3px;background:var(--brand);flex:0 0 auto;}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.8rem;}
+.card p:last-child{margin-bottom:0;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:600;padding:.2rem .55rem;border-radius:6px;
+  background:var(--accent-soft);color:#b3601a;margin-right:.35rem;
+}
+.tag.blue{background:var(--brand-soft);color:var(--brand-deep);}
+.meta{font-size:.8rem;color:var(--ink-3);margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line);display:flex;gap:.8rem;flex-wrap:wrap;}
+
+/* ---------- filter / search ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.85rem;box-shadow:var(--shadow);
+}
+.search-box{position:relative;flex:1 1 240px;min-width:180px;}
+.search-box input{
+  width:100%;padding:.62rem .9rem .62rem 2.3rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;background:var(--paper);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(47,111,214,.15);}
+.search-box::before{content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-52%);color:var(--ink-3);font-size:1.1rem;}
+.filters{display:flex;gap:.4rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .9rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:inherit;transition:.16s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.no-result{
+  display:none;padding:2.2rem 1rem;text-align:center;color:var(--ink-3);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+.no-result.show{display:block;}
+.count-note{font-size:.82rem;color:var(--ink-3);margin-left:auto;}
+
+/* ---------- guide list ---------- */
+.steps{counter-reset:s;display:grid;gap:1rem;}
+.step{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.35rem;
+  box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-weight:800;color:var(--brand);background:var(--brand-soft);
+  width:44px;height:44px;border-radius:11px;display:grid;place-items:center;font-size:.9rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.3rem;}
+.step p{margin:0;font-size:.93rem;color:var(--ink-2);}
+
+/* ---------- spotlight ---------- */
+.spot{
+  display:grid;grid-template-columns:.95fr 1.05fr;gap:2.2rem;align-items:center;
+  background:linear-gradient(135deg,#fff,#eef3fc);border:1px solid var(--line);border-radius:20px;
+  padding:2.2rem;box-shadow:var(--shadow);
+}
+.spot img{border-radius:16px;aspect-ratio:16/11;object-fit:cover;box-shadow:var(--shadow-lg);}
+.spot h2{margin-bottom:.7rem;}
+.spot ul{margin:.8rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.94rem;}
+.spot li{margin-bottom:.35rem;}
+
+/* ---------- author dialog ---------- */
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.person{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  text-align:center;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.person:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);}
+.person img{width:76px;height:76px;border-radius:50%;object-fit:cover;margin:0 auto .7rem;border:3px solid var(--brand-soft);}
+.person strong{display:block;font-size:.98rem;}
+.person span{font-size:.8rem;color:var(--ink-3);display:block;margin-bottom:.7rem;}
+.mini-btn{
+  border:1px solid var(--line);background:var(--paper);color:var(--brand-deep);border-radius:8px;
+  padding:.34rem .8rem;font-size:.8rem;font-weight:600;cursor:pointer;font-family:inherit;transition:.16s;
+}
+.mini-btn:hover{background:var(--brand-soft);border-color:var(--brand);}
+dialog{
+  border:none;border-radius:16px;padding:0;max-width:min(520px,92vw);width:100%;
+  box-shadow:0 24px 60px rgba(20,40,80,.32);color:var(--ink);
+}
+dialog::backdrop{background:rgba(20,34,58,.5);backdrop-filter:blur(2px);}
+.dlg-body{padding:1.7rem 1.8rem;}
+.dlg-body h3{margin-bottom:.6rem;}
+.dlg-body p{font-size:.93rem;color:var(--ink-2);}
+.dlg-close{
+  position:absolute;right:.7rem;top:.6rem;border:none;background:transparent;font-size:1.4rem;
+  line-height:1;color:var(--ink-3);cursor:pointer;width:36px;height:36px;border-radius:50%;
+}
+.dlg-close:hover{background:var(--paper);color:var(--ink);}
+
+/* ---------- faq ---------- */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card);box-shadow:var(--shadow);}
+.faq details{border-bottom:1px solid var(--line);}
+.faq details:last-child{border-bottom:none;}
+.faq summary{
+  cursor:pointer;padding:1.05rem 1.3rem;font-weight:600;font-size:.98rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;list-style:none;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--brand);font-weight:400;transition:transform .2s;}
+.faq details[open] summary::after{transform:rotate(45deg);}
+.faq summary:hover{background:var(--brand-soft);}
+.faq .faq-a{padding:0 1.3rem 1.15rem;color:var(--ink-2);font-size:.93rem;}
+
+/* ---------- interaction bar ---------- */
+.actions-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;box-shadow:var(--shadow);margin-top:2rem;
+}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:10px;padding:.5rem .95rem;font-size:.88rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:.16s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft);}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.act.on.like{background:var(--accent);border-color:var(--accent);color:#fff;}
+.act-spacer{margin-left:auto;font-size:.8rem;color:var(--ink-3);}
+
+/* ---------- footer ---------- */
+.site-footer{background:#16233c;color:#c4cee0;padding:3rem 0 1.6rem;margin-top:0;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;}
+.site-footer p{font-size:.87rem;color:#9fb0ca;}
+.site-footer a{color:#c4cee0;font-size:.87rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.5rem;}
+.foot-brand .logo{color:#fff;margin-bottom:.7rem;}
+.foot-brand .logo small{color:#9fb0ca;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8fa0bc;
+}
+
+/* ---------- toast & backtop ---------- */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#16233c;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:300;box-shadow:var(--shadow-lg);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#backtop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);cursor:pointer;
+  box-shadow:var(--shadow-lg);font-size:1.1rem;display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:.25s;z-index:150;
+}
+#backtop.show{opacity:1;pointer-events:auto;}
+#backtop:hover{background:var(--brand);color:#fff;}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:2.6rem 0;}
+  .hero-art{order:-1;max-width:560px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .people{grid-template-columns:repeat(2,1fr);}
+  .spot{grid-template-columns:1fr;padding:1.6rem;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.7rem;gap:.2rem;
+    box-shadow:var(--shadow-lg);display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .8rem;}
+  .nav-cta{text-align:center;}
+  .burger{display:block;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero-stats{gap:1.2rem;}
+  .hero-chip{display:none;}
+  .section{padding:2.4rem 0;}
+  .act-spacer{width:100%;margin-left:0;}
+  .foot-bottom{flex-direction:column;}
+}
+@media (max-width:480px){
+  .people{grid-template-columns:1fr;}
+  .hero-actions .btn{width:100%;justify-content:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="少萝吃78 首页">
+      <span class="logo-mark" aria-hidden="true">萝</span>
+      <span>少萝吃78<small>CONTENT BRAND</small></span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#about">品牌介绍</a>
+      <a href="#topics">内容专题</a>
+      <a href="#guide">观看指南</a>
+      <a href="#spotlight">精选解析</a>
+      <a href="#people">创作者</a>
+      <a href="#faq">常见问题</a>
+      <a class="nav-cta" href="#topics">开始浏览</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>内容整理 · 在线观看指引</span>
+        <h1 id="hero-title">少萝吃78</h1>
+        <p class="hero-lead">少萝吃78是一个以轻量短视频内容整理与解读为核心的品牌站点。我们把分散的片段、主题与观看入口梳理成清晰的目录，让「少萝吃78在线观看免费在线看」这件事变得直观、有据可循。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览内容专题 →</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>168+</strong><span>整理条目</span></div>
+          <div><strong>12</strong><span>主题专题</span></div>
+          <div><strong>4.8</strong><span>用户满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://picsum.photos/seed/shaoluo78-hero/900/675" alt="少萝吃78 品牌内容页面的浏览与整理场景示意" width="900" height="675" loading="eager" decoding="async">
+        <div class="hero-chip one"><b>●</b> 实时更新目录</div>
+        <div class="hero-chip two">精选专题 <b>12</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">品牌介绍</span>
+        <h2 id="about-title">少萝吃78 是什么，我们如何整理内容</h2>
+        <p>少萝吃78 不生产内容，而是做内容与观众之间的说明者。我们以条目化、可检索的方式，把一个主题拆解成可被理解的部分，让每一次「少萝吃78在线观看免费在线看」的检索都有明确的落点。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3><span class="dot" aria-hidden="true"></span>条目化整理</h3>
+          <p>每一条内容都会标注主题、时长区间、适配场景与更新状态。少萝吃78的目录遵循统一字段，避免观众在多个页面之间来回比对，减少无效点击。</p>
+          <p class="meta"><span class="tag blue">结构</span><span>阅读约 1 分钟</span></p>
+        </article>
+        <article class="card">
+          <h3><span class="dot" aria-hidden="true"></span>主题化归类</h3>
+          <p>我们将内容按生活、趣味、日常记录等角度归入专题。少萝吃78在线观看的入口与专题一一对应，页面顶部的标签筛选可以快速缩小范围。</p>
+          <p class="meta"><span class="tag">专题</span><span>12 个分类</span></p>
+        </article>
+        <article class="card">
+          <h3><span class="dot" aria-hidden="true"></span>体验优先</h3>
+          <p>页面以移动端优先设计，图片按需加载，交互保持在必要范围内。少萝吃78免费在线看一下的浏览路径被压缩到最少层级，方便快速定位。</p>
+          <p class="meta"><span class="tag blue">体验</span><span>移动优先</span></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS with filter/search -->
+  <section class="section alt" id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">内容专题</span>
+        <h2 id="topics-title">按主题浏览少萝吃78的内容目录</h2>
+        <p>在搜索框输入关键词，或点击下方标签进行筛选，结果会即时反馈在当前列表中。每个条目都对应一个具体的观看说明入口。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索内容专题</label>
+          <input id="searchInput" type="search" placeholder="搜索专题名称，如「日常」「趣味」…" autocomplete="off">
+        </div>
+        <div class="filters" role="group" aria-label="主题筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="生活" aria-pressed="false">生活</button>
+          <button class="chip" data-filter="趣味" aria-pressed="false">趣味</button>
+          <button class="chip" data-filter="记录" aria-pressed="false">记录</button>
+          <button class="chip" data-filter="指南" aria-pressed="false">指南</button>
+        </div>
+        <span class="count-note" id="countNote" aria-live="polite">共 8 条</span>
+      </div>
+
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card topic-card" data-cat="生活" data-text="日常片段整理 生活节奏">
+          <span class="tag">生活</span>
+          <h3>日常片段整理</h3>
+          <p>围绕日常节奏展开的片段合集。少萝吃78将同类片段按时间段归并，方便按自己的空余时间挑选对应的观看段落。</p>
+          <p class="meta"><span>2026-11-28 更新</span><span>6 个条目</span></p>
+        </article>
+        <article class="card topic-card" data-cat="趣味" data-text="趣味互动看点 轻松">
+          <span class="tag blue">趣味</span>
+          <h3>趣味互动看点</h3>
+          <p>以轻松互动为主线的看点汇总。少萝吃78在线观看的这部分内容强调短时长与高信息密度，适合碎片时间浏览。</p>
+          <p class="meta"><span>2026-11-25 更新</span><span>9 个条目</span></p>
+        </article>
+        <article class="card topic-card" data-cat="记录" data-text="场景记录 观察">
+          <span class="tag blue">记录</span>
+          <h3>场景记录观察</h3>
+          <p>记录类内容的整理与说明，重点在于场景与叙述顺序。少萝吃78把这些片段拆成可检索的条目，便于逐段回看。</p>
+          <p class="meta"><span>2026-11-20 更新</span><span>7 个条目</span></p>
+        </article>
+        <article class="card topic-card" data-cat="指南" data-text="观看路径指引 新手">
+          <span class="tag">指南</span>
+          <h3>观看路径指引</h3>
+          <p>面向首次访问用户的路径说明，从入口选择到条目阅读，帮助你理解少萝吃78免费在线看一下的浏览顺序与筛选方式。</p>
+          <p class="meta"><span>2026-11-18 更新</span><span>5 个条目</span></p>
+        </article>
+        <article class="card topic-card" data-cat="生活" data-text="节奏与时间 安排">
+          <span class="tag">生活</span>
+          <h3>节奏与时间安排</h3>
+          <p>关于内容时长与观看节奏的说明。少萝吃78建议按完整段落观看，避免频繁跳转造成的理解断层。</p>
+          <p class="meta"><span>2026-11-12 更新</span><span>4 个条目</span></p>
+        </article>
+        <article class="card topic-card" data-cat="趣味" data-text="轻松一刻 系列">
+          <span class="tag blue">趣味</span>
+          <h3>轻松一刻系列</h3>
+          <p>短小轻快的系列合集，覆盖多个趣味主题。少萝吃78在线观看的此系列按照更新频率排列，最新条目会出现在最前。</p>
+          <p class="meta"><span>2026-11-08 更新</span><span>11 个条目</span></p>
+        </article>
+        <article class="card topic-card" data-cat="记录" data-text="主题回看 索引">
+          <span class="tag blue">记录</span>
+          <h3>主题回看索引</h3>
+          <p>把以往更新按主题重新串起来，形成可回看的索引。少萝吃78的索引页支持按更新时间与主题双维度定位。</p>
+          <p class="meta"><span>2026-11-02 更新</span><span>8 个条目</span></p>
+        </article>
+        <article class="card topic-card" data-cat="指南" data-text="常见疑问 说明">
+          <span class="tag">指南</span>
+          <h3>常见疑问说明</h3>
+          <p>汇总首次使用中容易遇到的问题，包括栏目差异、更新节奏与页面操作。少萝吃78把高频疑问整理成了可展开的问答。</p>
+          <p class="meta"><span>2026-10-30 更新</span><span>6 个条目</span></p>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的专题，试试其他关键词或切换到「全部」。</div>
+
+      <div class="actions-bar">
+        <button class="act like" id="likeBtn" aria-pressed="false">♡ <span>点赞</span> <b id="likeNum">128</b></button>
+        <button class="act" id="favBtn" aria-pressed="false">☆ <span id="favText">收藏专题</span></button>
+        <button class="act" id="copyBtn">⧉ 复制链接</button>
+        <button class="act" id="shareBtn">↗ 分享提示</button>
+        <span class="act-spacer">收藏与点赞状态会保存在当前会话</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="section" id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观看指南</span>
+        <h2 id="guide-title">少萝吃78在线观看的四步路径</h2>
+        <p>对于第一次访问的朋友，按下面四步走可以最快找到想看的内容。步骤之间没有强制顺序，可按自身习惯调整。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div>
+            <h3>确定主题方向</h3>
+            <p>先在专题区判断自己更关注日常、趣味还是记录类内容。少萝吃78把主题标签放在每条内容最上方，扫一眼即可判断是否符合预期。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>使用筛选缩小范围</h3>
+            <p>利用搜索框与标签筛选快速收敛结果，结果数量会即时显示在右侧。少萝吃78在线观看的筛选为纯前端实现，无需等待页面重载。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>阅读条目说明</h3>
+            <p>每个条目都附有更新时间与条目数量，帮助你判断内容的新旧与厚度。少萝吃78免费在线看一下的说明文字尽量保持具体，避免模糊描述。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>收藏或回看</h3>
+            <p>遇到合适的专题可以点击收藏，按钮会变成已收藏状态；需要记录时可用复制链接保存当前页面位置，方便下次直接回到专题区。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPOTLIGHT -->
+  <section class="section alt" id="spotlight" aria-labelledby="spot-title">
+    <div class="wrap">
+      <div class="spot">
+        <img src="https://picsum.photos/seed/shaoluo78-spot/960/660" alt="少萝吃78 精选专题的内容结构与栏目示意" width="960" height="660" loading="lazy" decoding="async">
+        <div>
+          <span class="eyebrow">精选解析</span>
+          <h2 id="spot-title">本期聚焦：日常片段里的节奏感</h2>
+          <p>日常类内容之所以耐看，往往不在于信息量，而在于节奏。少萝吃78把这一类片段按「起—承—转」的叙述顺序重新排列，让观众在不被频繁打断的情况下读完一个完整段落。</p>
+          <ul>
+            <li><strong>顺序说明：</strong>条目按时间与主题双重排序，优先展示连贯段落。</li>
+            <li><strong>时长提示：</strong>每条标注大致区间，便于安排碎片时间。</li>
+            <li><strong>更新标识：</strong>近期有改动的条目会额外标注日期。</li>
+            <li><strong>关联入口：</strong>同一主题下的相邻条目互相指路。</li>
+          </ul>
+          <p style="margin-top:1rem;font-size:.88rem;color:var(--ink-3);">以上解析由少萝吃78内容组整理，仅代表对内容结构的观察。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PEOPLE -->
+  <section class="section" id="people" aria-labelledby="people-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">创作者</span>
+        <h2 id="people-title">参与内容整理与解读的成员</h2>
+        <p>点击「查看介绍」可以了解每位成员负责的栏目范围与整理方法，弹窗内容为说明性信息，不涉及具体内容版权。</p>
+      </div>
+      <div class="people">
+        <div class="person">
+          <img src="https://picsum.photos/seed/shaoluo78-p1/160/160" alt="少萝吃78 栏目编辑 林澜 的头像示意" width="160" height="160" loading="lazy" decoding="async">
+          <strong>林澜</strong>
+          <span>栏目编辑 · 生活方向</span>
+          <button class="mini-btn" data-author="林澜|负责生活类条目的整理与排序，关注片段之间的节奏衔接，主张「先看顺序，再看内容」。">查看介绍</button>
+        </div>
+        <div class="person">
+          <img src="https://picsum.photos/seed/shaoluo78-p2/160/160" alt="少萝吃78 专题策划 周屿 的头像示意" width="160" height="160" loading="lazy" decoding="async">
+          <strong>周屿</strong>
+          <span>专题策划 · 趣味方向</span>
+          <button class="mini-btn" data-author="周屿|负责趣味类专题的搭建，擅长把零散内容归并成有清晰边界的合集，便于按标签检索。">查看介绍</button>
+        </div>
+        <div class="person">
+          <img src="https://picsum.photos/seed/shaoluo78-p3/160/160" alt="少萝吃78 内容观察员 沈知 的头像示意" width="160" height="160" loading="lazy" decoding="async">
+          <strong>沈知</strong>
+          <span>内容观察 · 记录方向</span>
+          <button class="mini-btn" data-author="沈知|长期观察记录类内容的叙述结构，负责条目说明的撰写与校订，强调描述要具体、可核对。">查看介绍</button>
+        </div>
+        <div class="person">
+          <img src="https://picsum.photos/seed/shaoluo78-p4/160/160" alt="少萝吃78 体验编辑 许禾 的头像示意" width="160" height="160" loading="lazy" decoding="async">
+          <strong>许禾</strong>
+          <span>体验编辑 · 使用指引</span>
+          <button class="mini-btn" data-author="许禾|负责页面操作说明与观看指引的撰写，关注移动端的可读性，持续优化筛选与检索的反馈。">查看介绍</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于少萝吃78的常见疑问</h2>
+        <p>以下问题来自访问者的高频提问，点击标题可展开查看说明。若仍未解决，可通过页脚的联系入口反馈。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>少萝吃78在线观看的内容是如何分类的？</summary>
+          <div class="faq-a">站点按生活、趣味、记录、指南四个方向归类，每条内容带有主题标签与更新时间。少萝吃78在专题区提供标签筛选与关键词搜索，两者可以叠加使用，筛选结果为前端即时反馈。</div>
+        </details>
+        <details>
+          <summary>页面上的条目说明包含哪些字段？</summary>
+          <div class="faq-a">通常包含主题标签、条目名称、简短说明、更新日期与条目数量。少萝吃78尽量保持字段一致，便于横向比较不同专题的内容厚度与新鲜度。</div>
+        </details>
+        <details>
+          <summary>少萝吃78免费在线看一下是否需要在页面内注册？</summary>
+          <div class="faq-a">品牌站点本身仅提供内容整理与说明，不设置注册流程。点赞与收藏状态保存在当前浏览器会话中，刷新后会恢复初始状态，属于正常现象。</div>
+        </details>
+        <details>
+          <summary>专题会多久更新一次？</summary>
+          <div class="faq-a">常规专题约每两到三周做一次条目校订，节假日前后会适当调整。少萝吃78在每条内容上标注具体更新日期，便于判断是否为最新版本。</div>
+        </details>
+        <details>
+          <summary>遇到页面显示异常可以怎么处理？</summary>
+          <div class="faq-a">建议先刷新页面或切换网络环境；若图片未加载，可检查浏览器是否拦截了第三方图片资源。少萝吃78的图片均设置了自适应尺寸，正常网络下不会溢出容器。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="logo-mark" aria-hidden="true">萝</span><span>少萝吃78<small>CONTENT BRAND</small></span></div>
+        <p style="color:#9fb0ca;font-size:.87rem;">少萝吃78，专注内容整理与观看说明，把主题、条目与检索路径理清，让每次浏览更有方向。</p>
+      </div>
+      <div>
+        <h4>浏览</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#topics">内容专题</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#spotlight">精选解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#people">创作者说明</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#topics">标签筛选</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <p style="color:#9fb0ca;font-size:.87rem;">本页为品牌官方介绍页面，内容为整理与说明性信息。站内所有条目描述均为结构观察，不构成对第三方内容的承诺。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 少萝吃78 · 内容整理与观看说明</span>
+      <span>更新于 2026-12-03 · 页面为响应式设计</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backtop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="authorDlg" aria-labelledby="dlgTitle">
+  <div class="dlg-body">
+    <button class="dlg-close" id="dlgClose" aria-label="关闭">×</button>
+    <h3 id="dlgTitle">成员介绍</h3>
+    <p id="dlgText"></p>
+    <button class="btn btn-primary" id="dlgOk" style="margin-top:.6rem;">知道了</button>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- mobile nav ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- topic filter + search ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.topic-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var countNote = document.getElementById('countNote');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catMatch = (currentCat === 'all') || (card.getAttribute('data-cat') === currentCat);
+      var txt = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var qMatch = !q || txt.indexOf(q) !== -1;
+      var ok = catMatch && qMatch;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    noResult.classList.toggle('show', shown === 0);
+    countNote.textContent = '共 ' + shown + ' 条';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ searchInput.value = ''; applyFilter(); }
+  });
+  applyFilter();
+
+  /* ---------- like ---------- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeNum = document.getElementById('likeNum');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeNum.textContent, 10) || 0;
+    likeNum.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+    toast(liked ? '已点赞，感谢支持' : '已取消点赞');
+  });
+
+  /* ---------- favorite ---------- */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favText.textContent = faved ? '已收藏' : '收藏专题';
+    toast(faved ? '专题已收藏到当前会话' : '已取消收藏');
+  });
+
+  /* ---------- copy link ---------- */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制，可粘贴分享'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- share ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: '少萝吃78 · 内容专题', text: '少萝吃78在线观看的内容整理与观看指南', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).then(function(){ toast('已调起系统分享'); }).catch(function(){});
+    }else{
+      toast('可复制当前链接后分享给朋友');
+    }
+  });
+
+  /* ---------- author dialog ---------- */
+  var dlg = document.getElementById('authorDlg');
+  var dlgTitle = document.getElementById('dlgTitle');
+  var dlgText = document.getElementById('dlgText');
+  document.querySelectorAll('.mini-btn[data-author]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var parts = btn.getAttribute('data-author').split('|');
+      dlgTitle.textContent = parts[0];
+      dlgText.textContent = parts[1];
+      if(typeof dlg.showModal === 'function'){ dlg.showModal(); }
+      else{ dlg.setAttribute('open',''); }
+    });
+  });
+  function closeDlg(){
+    if(typeof dlg.close === 'function'){ dlg.close(); }
+    else{ dlg.removeAttribute('open'); }
+  }
+  document.getElementById('dlgClose').addEventListener('click', closeDlg);
+  document.getElementById('dlgOk').addEventListener('click', closeDlg);
+  dlg.addEventListener('click', function(e){
+    if(e.target === dlg){ closeDlg(); }
+  });
+
+  /* ---------- back to top ---------- */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    backtop.classList.toggle('show', window.scrollY > 480);
+  }, { passive: true });
+  backtop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- card keyboard focus ---------- */
+  document.querySelectorAll('.card').forEach(function(card){
+    if(!card.querySelector('a,button')){
+      card.setAttribute('tabindex','0');
+    }
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "少萝吃78",
+  "alternateName": "少萝吃78在线观看",
+  "url": "https://www.shaoluochi78.example/",
+  "description": "少萝吃78 品牌官方站，提供内容专题整理、观看指南与使用说明，覆盖少萝吃78在线观看免费在线看相关检索需求。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "少萝吃78",
+    "url": "https://www.shaoluochi78.example/",
+    "description": "少萝吃78 内容整理与解读团队"
+  }
+}
+</script>
+</body>
+        </html>
